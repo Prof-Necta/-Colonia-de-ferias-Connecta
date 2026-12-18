@@ -1,0 +1,22 @@
+A2.4 — Apelido ou cópia?
+
+Sem executar, descubra o que cada print mostra. Depois, execute e confira.
+
+a = [1, 2, 3]
+b = a
+c = a.copy()
+
+b.append(4)
+c.append(99)
+
+print(a)
+print(b)
+print(c)
+
+a) O que cada um dos três print mostra.
+
+Resposta:
+
+b) Explique com suas palavras: por que a mudou, se o programa só alterou b?
+
+Resposta:

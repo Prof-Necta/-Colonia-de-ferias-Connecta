@@ -1,0 +1,86 @@
+G1.1 — trabalho_final_v3_AGORA_VAI.docx
+
+A Bia está escrevendo um trabalho em grupo. A pasta dela tem estes arquivos:
+trabalho.docx
+trabalho_v2.docx
+trabalho_v2_corrigido.docx
+trabalho_final.docx
+trabalho_final_v3_AGORA_VAI.docx
+trabalho_final_v3_AGORA_VAI_revisao_do_Caio.docx
+
+a) Cite dois problemas que esse jeito de guardar versões causa.
+
+Resposta:
+
+b) Que informações sobre cada versão o controle de versão guardaria e os nomes de arquivo não guardam?
+
+Resposta:
+
+
+G1.2 — Git ou GitHub?
+
+Para cada frase, responda Git, GitHub ou os dois.
+
+1. Funciona no seu computador, mesmo sem internet.
+2. É um site para guardar e compartilhar repositórios.
+3. Registra as versões de um projeto.
+4. Permite que outras pessoas vejam o seu projeto pelo navegador.
+5. É instalado no computador e usado pelo terminal.
+
+Resposta:
+1.
+2.
+3.
+4.
+5.
+
+
+G1.3 — O Git está instalado?
+
+Abra o terminal do VS Code e rode o comando que mostra a versão do Git instalada.
+
+Qual versão aparece no seu computador? Se aparecer uma mensagem de erro dizendo que git não é reconhecido, o que provavelmente aconteceu?
+
+Resposta:
+
+
+G1.4 — Seu primeiro repositório
+
+1. Crie a pasta minha-receita em Documentos e, dentro dela, o arquivo receita.txt com o nome de uma receita.
+2. Abra o terminal nessa pasta e transforme-a em um repositório.
+3. Rode o git status.
+
+a) O que o git init criou dentro da pasta?
+
+Resposta:
+
+b) Segundo o git status, o Git já está guardando versões do receita.txt? Que palavra da resposta mostra isso?
+
+Resposta:
+
+
+G1.5 — A pasta .git
+
+Um colega quer "limpar" a pasta do projeto e pensa em apagar a pasta .git, já que ela nem aparece no Explorador de Arquivos.
+
+a) O que acontece se ele apagar a .git?
+
+Resposta:
+
+b) E se ele rodar o git init de novo numa pasta que já é um repositório?
+
+Resposta:
+
+
+G1.6 — Na ordem certa
+
+Os passos abaixo transformam uma pasta de projeto em repositório e conferem o resultado, mas estão fora de ordem.
+
+A. rodar git status
+B. abrir o terminal na pasta do projeto
+C. rodar git init
+D. conferir se o Git está instalado
+
+Escreva as letras na ordem correta. Em seguida, explique por que o passo B precisa vir antes do C.
+
+Resposta:

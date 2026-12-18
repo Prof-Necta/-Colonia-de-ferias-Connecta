@@ -1,0 +1,115 @@
+G4.1 — O que tem num commit?
+
+Cite as cinco informações que todo commit guarda. Qual delas você escreve e quais o Git cria sozinho?
+
+Resposta:
+
+
+G4.2 — O primeiro commit
+
+No treino-git, com o ola.py na staging area, faça o primeiro commit com a mensagem Cria o programa de boas-vindas.
+
+a) O que quer dizer root-commit?
+
+Resposta:
+
+b) Rode o git status depois do commit. O que ele mostra?
+
+Resposta:
+
+
+G4.3 — Boa ou ruim?
+
+Classifique cada mensagem de commit como boa ou ruim. Reescreva as ruins.
+
+1. Atualização
+2. Adiciona o cálculo da média de notas
+3. final 2
+4. Corrige a divisão por zero na média
+5. mudei umas coisas no código e arrumei o menu e também a lista
+6. Remove a opção de sair duplicada no menu
+7. teste
+8. Adiciona o arquivo .gitignore
+
+Resposta:
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+
+
+G4.4 — Esqueceu as aspas
+
+Acrescente ao ola.py a linha print("Estou aprendendo Git."), salve e rode o git add ola.py. Depois, alguém tentou fazer o commit assim:
+$ git commit -m Adiciona segunda mensagem
+error: pathspec 'segunda' did not match any file(s) known to git
+error: pathspec 'mensagem' did not match any file(s) known to git
+
+a) Por que o Git procurou arquivos chamados segunda e mensagem?
+
+Resposta:
+
+b) O commit foi feito? Escreva o comando correto.
+
+Resposta:
+
+
+G4.5 — O segundo commit e o histórico
+
+Faça o commit do exercício anterior, agora com as aspas, e veja o histórico resumido com git log --oneline.
+
+a) Qual commit aparece em cima no git log --oneline: o mais novo ou o mais antigo?
+
+Resposta:
+
+b) O que são os 7 caracteres no começo de cada linha?
+
+Resposta:
+
+
+G4.6 — Lendo o git log
+
+Leia o histórico completo do treino-git (2 commits: 6ef04fd Adiciona segunda mensagem e 6aa2607 Cria o programa de boas-vindas, Author: Aluno Connecta <aluno@exemplo.com>).
+
+a) Quantos commits o repositório tem?
+
+Resposta:
+
+b) De onde o Git tirou o texto Aluno Connecta <aluno@exemplo.com>?
+
+Resposta:
+
+c) Se o histórico fosse grande e aparecesse um : na última linha do terminal, o que fazer?
+
+Resposta:
+
+
+G4.7 — status ou log?
+
+Para cada pergunta, qual comando responde: git status ou git log?
+
+1. Quais arquivos foram modificados desde o último commit?
+2. Quantos commits o projeto tem?
+3. Quem fez o primeiro commit?
+4. O que está na staging area agora?
+5. Qual foi a mensagem do commit de ontem?
+
+Resposta:
+1.
+2.
+3.
+4.
+5.
+
+
+G4.8 — A colônia no Git
+
+Transforme a pasta colonia-de-ferias (a dos seus exercícios) em um repositório e registre o seu trabalho com um commit por capítulo já resolvido.
+
+Cole no respostas.txt a saída do seu git log --oneline.
+
+Resposta:

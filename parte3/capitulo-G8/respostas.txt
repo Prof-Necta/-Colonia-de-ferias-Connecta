@@ -1,0 +1,16 @@
+G8.1 — Publique a sua colônia
+
+Use o repositório colonia-de-ferias do exercício G4.8 (se ainda não fez, comece por ele) e cumpra todos os requisitos:
+1. Histórico: um commit para cada capítulo resolvido, com mensagens descritivas.
+2. .gitignore: ignorando a __pycache__/ e outros arquivos gerados.
+3. Branch: crie a branch desafios, faça nela os commits dos desafios integradores da Parte 1 e integre-a à main com um merge.
+4. README: um README.md com o seu nome, o que tem no repositório (as partes e os capítulos) e como executar um exercício.
+5. GitHub: publique a main num repositório chamado colonia-de-ferias, na sua conta.
+6. Conferência: no final, o git status deve mostrar nothing to commit, working tree clean.
+
+Cole no respostas.txt: o link do repositório no GitHub e a saída do git log --oneline --graph --all.
+
+Resposta:
+Link do repositório:
+
+Saída do git log --oneline --graph --all:

@@ -1,0 +1,27 @@
+A8.3 — Siga as chamadas
+
+Sem executar, descubra o que este programa mostra. Desenhe a pilha de chamadas.
+
+def misterio(n):
+    if n == 0:
+        return 0
+    return n % 10 + misterio(n // 10)
+
+print(misterio(7))
+print(misterio(482))
+print(misterio(1001))
+
+a) Escreva a saída.
+
+Resposta:
+
+b) Explique em uma frase o que a função misterio calcula.
+
+Resposta:
+
+
+A8.5 — Fibonacci, rápido e devagar
+
+Por que a função é chamada tantas vezes? O que isso diz sobre usar recursão para o Fibonacci?
+
+Resposta:

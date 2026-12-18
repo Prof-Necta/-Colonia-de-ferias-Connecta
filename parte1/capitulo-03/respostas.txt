@@ -1,0 +1,57 @@
+3.4 — Que tipo é esse?
+
+Sem executar, descubra o que cada linha mostra.
+
+print(type(10))
+print(type(3.5))
+print(type("10"))
+print(type(True))
+print(type(10 / 2))
+print(type("False"))
+
+Escreva a saída de cada linha. Qual delas surpreendeu você? Por quê?
+
+Resposta:
+1.
+2.
+3.
+4.
+5.
+6.
+Qual surpreendeu e por quê:
+
+
+3.6 — Texto não soma com número
+
+Para cada programa (ex06a.py e ex06b.py): qual é o tipo do erro, o que ele quer dizer e como você corrigiu.
+
+Resposta:
+ex06a.py:
+ex06b.py:
+
+
+3.10 — Verdadeiro ou falso?
+
+Sem executar, descubra o resultado de cada comparação.
+
+print(5 > 3)
+print(2 == 2.0)
+print("a" == "A")
+print(10 != 10)
+print(7 >= 7)
+print(2 + 3 * 4 > 13)
+print("10" == 10)
+print(10 // 3 == 10 / 3)
+
+Escreva True ou False para cada linha. Escolha duas e explique o porquê.
+
+Resposta:
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+Explicação de duas:

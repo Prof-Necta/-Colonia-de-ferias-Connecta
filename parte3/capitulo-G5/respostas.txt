@@ -1,0 +1,113 @@
+G5.1 — Qual diff?
+
+Para cada situação, qual comando mostra a alteração: git diff ou git diff --staged?
+
+1. Você editou o ola.py e ainda não rodou o git add.
+2. Você editou o ola.py, rodou o git add e quer revisar antes do commit.
+3. Você quer saber o que vai entrar no próximo commit.
+4. Você quer ver o que mudou e ainda não foi preparado.
+
+Resposta:
+1.
+2.
+3.
+4.
+
+
+G5.2 — Antes e depois do git add
+
+No treino-git, troque a segunda linha do ola.py por print("Estou aprendendo Git nas férias.") e salve. Depois, rode: git diff, git add ola.py, git diff, git diff --staged.
+
+a) O que significam as linhas que começam com - e com +? E a linha que começa com um espaço?
+
+Resposta:
+
+b) Por que o segundo git diff não mostrou nada?
+
+Resposta:
+
+c) Faça o commit com a mensagem Atualiza a segunda mensagem. Quantas linhas o Git diz que entraram e saíram?
+
+Resposta:
+
+
+G5.3 — Lendo um diff
+
+Leia o diff abaixo, de um arquivo de compras:
+ arroz
+-feijão
++feijão preto
+ leite
+-pão
++café
+
+a) Quais linhas não mudaram?
+
+Resposta:
+
+b) Escreva como o arquivo estava antes e como ficou depois da alteração.
+
+Resposta:
+
+
+G5.4 — Dois assuntos, dois commits
+
+O Caio fez duas alterações sem relação entre si no projeto dele: corrigiu um erro de cálculo em media.py e acrescentou uma opção nova ao menu em menu.py. Os dois arquivos estão modificados.
+
+Escreva a sequência de comandos para registrar as alterações em dois commits, um para cada assunto, com boas mensagens. Por que isso é melhor do que um commit só?
+
+Resposta:
+
+
+G5.5 — Ignorar ou versionar?
+
+Para cada arquivo, diga se ele deve ser versionado ou ignorado (ir para o .gitignore).
+
+1. ola.py
+2. __pycache__/: pasta que o Python cria sozinho ao executar
+3. .env: arquivo com uma senha do banco de dados
+4. README.md
+5. erros.log: registro de erros gerado a cada execução
+6. .gitignore
+
+Anote o número de cada arquivo com "versionar" ou "ignorar" e explique o 3.
+
+Resposta:
+1.
+2.
+3.
+4.
+5.
+6.
+Explicação do 3:
+
+
+G5.6 — Criando o .gitignore
+
+No treino-git, crie uma pasta __pycache__ e um arquivo vazio erros.log. Depois crie o arquivo .gitignore com __pycache__/ e *.log.
+
+a) O que significa o * em *.log?
+
+Resposta:
+
+b) Faça o commit do .gitignore. Qual comando e qual mensagem você usou?
+
+Resposta:
+
+
+G5.7 — Tarde demais para ignorar?
+
+A Lia fez commit do arquivo notas.log na semana passada. Hoje, ela acrescentou *.log ao .gitignore, mas, ao editar o notas.log, ele continua aparecendo como modified no git status.
+
+Por que o .gitignore não funcionou para esse arquivo?
+
+Resposta:
+
+
+G5.8 — O histórico até aqui
+
+Confira o histórico do treino-git com git log --oneline.
+
+Cole a saída no respostas.txt. Quantos commits ele tem e qual é a mensagem do mais recente?
+
+Resposta:

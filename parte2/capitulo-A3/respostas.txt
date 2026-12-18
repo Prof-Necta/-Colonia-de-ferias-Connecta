@@ -1,0 +1,23 @@
+A3.1 — Desempacotando
+
+Sem executar, descubra o que este programa mostra.
+
+data = (25, 12, 2026)
+dia, mes, ano = data
+print(dia, "/", mes)
+
+a, b, c = 1, 2, 3
+a, c = c, a
+print(a, b, c)
+
+pares = [(1, "um"), (2, "dois")]
+for numero, nome in pares:
+    print(nome, numero * 10)
+
+a) Escreva a saída completa.
+
+Resposta:
+
+b) O que aconteceria com a linha dia, mes = data? Por quê?
+
+Resposta:

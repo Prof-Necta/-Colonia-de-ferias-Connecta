@@ -1,0 +1,119 @@
+G2.1 — Qual comando?
+
+Para cada situação, qual é o comando?
+
+1. Descobrir em que pasta o terminal está.
+2. Ver os arquivos e as pastas que existem aqui.
+3. Entrar na pasta colonia-de-ferias.
+4. Voltar para a pasta de cima.
+5. Ver o nome da branch atual.
+6. Ver o nome configurado no Git.
+
+Resposta:
+1.
+2.
+3.
+4.
+5.
+6.
+
+
+G2.2 — Caminho entre as pastas
+
+Veja a organização das pastas abaixo. O terminal está em Documents.
+
+Documents/
+    colonia-de-ferias/
+        parte1/
+            capitulo-04/
+        parte3/
+            treino-git/
+
+a) Quais comandos levam o terminal até capitulo-04, uma pasta por vez?
+
+Resposta:
+
+b) Estando em capitulo-04, quais comandos levam até treino-git?
+
+Resposta:
+
+c) Depois de cada cd, que comando confirma onde o terminal está?
+
+Resposta:
+
+
+G2.3 — Quem é você para o Git?
+
+Configure o seu nome e o seu e-mail no Git, para todos os repositórios do computador. Depois, confira os valores.
+
+Anote os quatro comandos que você usou: dois para configurar e dois para conferir.
+
+Resposta:
+
+
+G2.4 — Global ou local?
+
+A Duda configurou user.email como duda@email.com com --global. Depois, dentro do repositório estagio, rodou git config user.email "duda@empresa.com" (sem --global).
+
+a) Que e-mail vai aparecer nos commits do repositório estagio?
+
+Resposta:
+
+b) E nos commits de outros repositórios do computador dela?
+
+Resposta:
+
+c) Em que arquivo fica cada uma das duas configurações?
+
+Resposta:
+
+
+G2.5 — main ou master?
+
+Escolha o comando certo para cada situação:
+A. git init -b main
+B. git config --global init.defaultBranch main
+C. git branch -m main
+
+1. O repositório já existe e a branch se chama master. Você quer renomeá-la para main.
+2. Você vai criar um repositório novo agora e quer que ele já nasça com main.
+3. Você quer que todos os próximos git init do computador comecem com main.
+
+Anote o número de cada situação com a letra do comando. Depois, responda: o comando B muda o nome da branch dos repositórios que já existem?
+
+Resposta:
+1.
+2.
+3.
+O comando B muda os repositórios que já existem?:
+
+
+G2.6 — Conferindo a branch
+
+No repositório minha-receita (exercício G1.4), descubra o nome da branch atual. Se for master, renomeie para main e confira de novo.
+
+Qual nome apareceu no seu repositório? Se precisou renomear, o git branch -m main mostrou alguma mensagem?
+
+Resposta:
+
+
+G2.7 — O que cada comando responde?
+
+Para cada comando, diga se ele só mostra uma informação ou se muda alguma coisa (no computador, na configuração ou no repositório). Se mudar, diga o quê.
+
+1. pwd
+2. cd ..
+3. git config --global user.name
+4. git config --global user.name "Lia"
+5. git status
+6. git init
+7. git branch -m main
+
+Resposta:
+1.
+2.
+3.
+4.
+5.
+6.
+7.

@@ -1,0 +1,31 @@
+5.5 — Quantas voltas?
+
+Sem executar, descubra o que este programa mostra.
+
+for i in range(3):
+    print("Volta", i)
+
+total = 0
+for numero in range(1, 5):
+    total = total + numero
+print("Total:", total)
+
+contador = 10
+while contador > 0:
+    contador = contador - 3
+print("Contador:", contador)
+
+a) Escreva a saída completa.
+
+Resposta:
+
+b) Quantas vezes o while repetiu? Faça o teste de mesa da variável contador.
+
+Resposta:
+
+
+5.6 — O laço que não para
+
+Por que o laço do ex06.py não para? O que precisa mudar dentro dele?
+
+Resposta:

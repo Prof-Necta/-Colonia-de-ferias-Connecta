@@ -1,0 +1,40 @@
+2.3 — Com aspas ou sem aspas?
+
+Sem executar, descubra o que este programa mostra. Na primeira linha, a pessoa digitou Carla.
+
+nome = input("Seu nome: ")
+print("nome")
+print(nome)
+print("Olá,", nome, "!")
+print("Tudo", "pronto", "para", "as", "férias")
+print()
+print("Fim")
+
+a) Escreva, linha por linha, tudo o que aparece no terminal.
+
+Resposta:
+
+b) Por que a segunda e a terceira linhas do programa mostram coisas diferentes?
+
+Resposta:
+
+
+2.4 — Três erros, um de cada vez
+
+Para cada erro do ex04.py: em que linha estava, qual foi a mensagem (a última linha do erro) e o que você corrigiu.
+
+Resposta:
+Erro 1:
+Linha:
+Mensagem:
+Correção:
+
+Erro 2:
+Linha:
+Mensagem:
+Correção:
+
+Erro 3:
+Linha:
+Mensagem:
+Correção:

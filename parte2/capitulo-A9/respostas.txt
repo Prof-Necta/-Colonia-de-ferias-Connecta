@@ -1,0 +1,5 @@
+A9.2 — Quantas comparações?
+
+Em qual caso a busca linear ganhou? Por que, em geral, a binária é tão mais rápida?
+
+Resposta:

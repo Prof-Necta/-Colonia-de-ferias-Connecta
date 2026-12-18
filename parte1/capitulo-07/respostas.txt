@@ -1,0 +1,59 @@
+7.3 — print ou return?
+
+Sem executar, descubra o que este programa mostra.
+
+def mostrar_soma(a, b):
+    print(a + b)
+
+def calcular_soma(a, b):
+    return a + b
+
+x = mostrar_soma(2, 3)
+y = calcular_soma(2, 3)
+print("x =", x)
+print("y =", y)
+print(calcular_soma(10, 5) * 2)
+
+a) Escreva a saída completa.
+
+Resposta:
+
+b) Por que x e y ficaram diferentes?
+
+Resposta:
+
+
+7.4 — Antes da hora e sem argumento
+
+Para cada programa (ex04a.py e ex04b.py): qual é o erro e por que ele acontece?
+
+Resposta:
+ex04a.py:
+ex04b.py:
+
+
+7.11 — O que fica dentro da função
+
+Sem executar, descubra o que este programa mostra.
+
+def calcular_bonus(salario):
+    bonus = salario * 10 / 100
+    salario = salario + bonus
+    return salario
+
+salario = 2000
+novo = calcular_bonus(1500)
+print(novo)
+print(salario)
+
+a) Escreva a saída.
+
+Resposta:
+
+b) Por que o salario do programa principal não mudou, se a função faz salario = salario + bonus?
+
+Resposta:
+
+c) O que acontece se o programa tiver um print(bonus) na última linha?
+
+Resposta:

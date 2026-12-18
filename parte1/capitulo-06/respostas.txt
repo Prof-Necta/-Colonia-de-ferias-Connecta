@@ -1,0 +1,26 @@
+6.3 — Índices
+
+Sem executar, descubra o que este programa mostra.
+
+cores = ["azul", "laranja", "verde", "roxo"]
+print(cores[0])
+print(cores[-1])
+print(cores[1], cores[-2])
+print(len(cores))
+cores[2] = "amarelo"
+print(cores)
+
+a) Escreva a saída completa.
+
+Resposta:
+
+b) O que aconteceria se o programa tivesse a linha print(cores[4])? Por quê?
+
+Resposta:
+
+
+6.10 — Dias da semana
+
+Por que uma tupla, e não uma lista, combina com os dias da semana? O que acontece se o programa tentar fazer dias[0] = "feriado"?
+
+Resposta:

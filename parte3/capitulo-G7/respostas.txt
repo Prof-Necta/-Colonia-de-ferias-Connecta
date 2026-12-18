@@ -1,0 +1,97 @@
+G7.1 — Público ou privado?
+
+Para cada repositório, você escolheria a visibilidade pública ou privada? Justifique.
+
+1. O portfólio com os seus projetos de estudo, para mostrar em entrevistas de estágio.
+2. O sistema de notas de uma escola, com dados dos alunos.
+3. Os exercícios desta colônia de férias.
+4. Um projeto com um arquivo .env que tem uma senha.
+
+Resposta:
+1.
+2.
+3.
+4.
+
+
+G7.2 — Login seguro
+
+a) Por que o GitHub não aceita a sua senha da conta nos comandos git push pelo terminal?
+
+Resposta:
+
+b) Na Aula 8, como a autenticação foi feita no seu computador?
+
+Resposta:
+
+c) Um colega postou no grupo da turma um print do terminal mostrando o token de acesso dele. O que ele deve fazer?
+
+Resposta:
+
+
+G7.3 — Ligando ao remoto
+
+Crie no GitHub um repositório vazio chamado treino-git (sem README). Depois, ligue o seu repositório local a ele e confira com git remote -v.
+
+a) O que é o origin?
+
+Resposta:
+
+b) O git remote add enviou algum arquivo para o GitHub?
+
+Resposta:
+
+
+G7.4 — O primeiro push
+
+Envie a branch main para o GitHub (git push -u origin main) e atualize a página do repositório no navegador.
+
+a) Explique cada parte do comando: push, -u, origin e main.
+
+Resposta:
+
+b) Depois do push, o que aparece na página do repositório? Confira os commits: são os mesmos do git log?
+
+Resposta:
+
+
+G7.5 — Um README para o projeto
+
+Crie no treino-git o arquivo README.md com título, frase dizendo o que é o projeto, como executar e o que você praticou. Faça o commit e o push.
+
+Escreva os três comandos que você usou para enviar o README para o GitHub.
+
+Resposta:
+
+
+G7.6 — Duas cópias, um projeto
+
+Clone o treino-git do GitHub numa outra pasta (Documents/treino-git-bia). Na cópia da "Bia", acrescente uma linha ao ola.py, faça o commit e o git push. Depois, volte para a pasta original, treino-git.
+
+a) A linha nova já aparece no ola.py da pasta original? Por quê?
+
+Resposta:
+
+b) Qual comando traz o commit da Bia para a pasta original? Rode e confira com o git log --oneline.
+
+Resposta:
+
+
+G7.7 — fetch ou pull?
+
+a) Qual é a diferença entre o git fetch e o git pull?
+
+Resposta:
+
+b) Em que situação vale a pena usar o git fetch primeiro?
+
+Resposta:
+
+
+G7.8 — O dia a dia em equipe
+
+A Ana e o Caio trabalham no mesmo repositório do GitHub. Cada um tem o seu clone.
+
+Coloque em ordem os passos de um dia de trabalho do Caio, do momento em que ele abre o projeto até deixar o trabalho no GitHub: git push, git pull, git add, editar os arquivos, git commit, git status. Explique por que o git pull vem primeiro.
+
+Resposta:

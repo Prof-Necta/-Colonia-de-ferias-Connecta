@@ -1,0 +1,17 @@
+A5.2 — Operações com conjuntos
+
+Sem executar, descubra o que este programa mostra.
+
+a = {1, 2, 3, 4}
+b = {3, 4, 5}
+print(sorted(a | b))
+print(sorted(a & b))
+print(sorted(a - b))
+print(sorted(b - a))
+print(len(a ^ b))
+a.add(3)
+print(len(a))
+
+Escreva a saída de cada linha. Por que a última mostra 4, se o programa fez a.add(3)?
+
+Resposta:

@@ -1,0 +1,24 @@
+4.12 — Previsão do tempo
+
+Sem executar, descubra tudo o que este programa mostra na tela.
+
+temperatura = 28
+chovendo = False
+
+if temperatura > 25:
+    if chovendo:
+        print("Calor, mas leve o guarda-chuva.")
+    else:
+        print("Dia de praia!")
+        print("Beba bastante água.")
+else:
+    print("Leve um casaco.")
+print("Fim da previsão.")
+
+a) Tudo o que o programa mostra, linha por linha.
+
+Resposta:
+
+b) O que aparece se temperatura = 18 e chovendo = True?
+
+Resposta:

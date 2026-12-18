@@ -1,0 +1,134 @@
+G3.1 — Cada coisa no seu lugar
+
+Para cada descrição, qual é a área: A, B ou C?
+(A) Working directory  (B) Staging area  (C) Repositório
+
+1. Guarda as versões registradas do projeto, os commits.
+2. É a pasta onde você cria e edita os arquivos.
+3. É a "sala de espera": o que está aqui entra no próximo commit.
+4. Um arquivo recém-criado começa aqui.
+5. O git add leva o arquivo para cá.
+
+Resposta:
+1.
+2.
+3.
+4.
+5.
+
+
+G3.2 — Verdadeiro ou falso?
+
+1. O git add registra uma versão definitiva do projeto no repositório.
+2. Um arquivo untracked é um arquivo que o Git ainda não acompanha.
+3. O git status altera os arquivos do projeto.
+4. Se você editar um arquivo depois do git add, a staging area continua com a versão de antes da edição.
+5. Dá para escolher quais arquivos vão para a staging area, um de cada vez.
+
+Anote V ou F para cada item. Para cada falsa, escreva a frase corrigida.
+
+Resposta:
+1.
+2.
+3.
+4.
+5.
+
+
+G3.3 — Lendo o git status
+
+Um colega rodou o git status e recebeu a resposta:
+Changes to be committed: new file: ex01.py
+Untracked files: ex02.py
+
+a) Qual arquivo já está na staging area?
+
+Resposta:
+
+b) Qual arquivo o Git ainda não acompanha?
+
+Resposta:
+
+c) Que comando prepara o arquivo que falta?
+
+Resposta:
+
+
+G3.4 — Seu repositório de treino
+
+1. Crie a pasta treino-git dentro de Documentos.
+2. Abra o terminal nessa pasta e transforme-a em um repositório com git init -b main.
+3. Crie o arquivo ola.py com a linha print("Olá, Git!") e salve.
+4. Rode o git status.
+
+Em que área o ola.py está agora?
+
+Resposta:
+
+
+G3.5 — Preparando o arquivo
+
+Continue no treino-git. Leve o ola.py para a staging area e confira com git status.
+
+a) Em que área o ola.py está agora?
+
+Resposta:
+
+b) O que significa No commits yet?
+
+Resposta:
+
+
+G3.6 — O que o git status vai mostrar?
+
+Num repositório novo, sem commits, alguém criou os arquivos a.py e b.py e rodou:
+git add a.py
+git status
+
+Antes de testar, escreva as partes principais da resposta do git status: os títulos das seções e o nome dos arquivos em cada uma. Depois, faça o teste num repositório novo e compare.
+
+Resposta:
+
+
+G3.7 — As três áreas, passo a passo
+
+Acompanhe o ola.py em três momentos: 1. você criou o arquivo; 2. rodou git add ola.py; 3. editou o arquivo e salvou.
+
+Complete cada momento com ola.py em cada área onde o arquivo existe, ou - se ele não estiver na área. Se as versões de duas áreas forem diferentes, escreva ola.py (nova) e ola.py (antiga).
+
+Resposta:
+Momento 1: working =   staging =   repositório =
+Momento 2: working =   staging =   repositório =
+Momento 3: working =   staging =   repositório =
+
+Por fim, explique: por que o repositório fica vazio nos três momentos?
+
+Resposta:
+
+
+G3.8 — O arquivo que não existe
+
+Ao tentar preparar o ola.py, alguém recebeu esta mensagem:
+$ git add ola.pi
+fatal: pathspec 'ola.pi' did not match any files
+
+O que aconteceu? Qual é o comando correto?
+
+Resposta:
+
+
+G3.9 — Editado depois do git add
+
+No treino-git, com o ola.py já na staging area, acrescente ao arquivo a linha print("Estou aprendendo Git.") e salve. Rode o git status.
+
+a) Por que o mesmo arquivo aparece em duas seções?
+
+Resposta:
+
+b) Qual versão do ola.py entraria no próximo commit: a de uma linha ou a de duas?
+
+Resposta:
+
+c) Que comando deixa a staging area com a versão nova? Rode e confira com o git status.
+
+Resposta:

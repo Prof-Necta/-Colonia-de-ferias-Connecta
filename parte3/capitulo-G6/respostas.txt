@@ -1,0 +1,99 @@
+G6.1 — Para que serve uma branch?
+
+a) Explique com suas palavras o que é uma branch e cite uma situação em que ela ajuda.
+
+Resposta:
+
+b) O que o HEAD indica?
+
+Resposta:
+
+
+G6.2 — Criando a branch
+
+No treino-git, veja as branches que existem, crie a branch despedida já entrando nela e confira de novo.
+
+O que o * indica? Escreva os dois comandos que fariam o mesmo que o git switch -c despedida.
+
+Resposta:
+
+
+G6.3 — Um commit na branch
+
+Na branch despedida, acrescente ao ola.py a linha print("Até a próxima!"), salve e faça o commit "Adiciona despedida".
+
+Onde está a main agora? E a despedida? Por que elas estão em commits diferentes?
+
+Resposta:
+
+
+G6.4 — Voltando para a main
+
+Volte para a branch main e abra o ola.py no VS Code.
+
+a) A linha print("Até a próxima!") está no arquivo? Por quê?
+
+Resposta:
+
+b) Volte para a despedida (git switch despedida) e olhe o arquivo de novo. O que mudou?
+
+Resposta:
+
+
+G6.5 — Merge fast-forward
+
+Na main, integre a branch despedida (git merge despedida) e veja o histórico.
+
+a) O que significa Fast-forward ("avanço rápido")?
+
+Resposta:
+
+b) O merge criou um commit novo?
+
+Resposta:
+
+c) Por que o merge foi feito estando na main, e não na despedida?
+
+Resposta:
+
+
+G6.6 — A branch que não existe
+
+Alguém tentou trocar para a branch do resumo de estudos:
+$ git switch resumo
+fatal: invalid reference: resumo
+
+O que aconteceu? Escreva dois jeitos de resolver, conforme o que a pessoa queria.
+
+Resposta:
+
+
+G6.7 — Onde está cada um?
+
+Num repositório novo, com um commit A na main, alguém rodou:
+git switch -c tela
+(commit B)
+(commit C)
+git switch main
+(commit D)
+
+a) Para qual commit aponta cada branch, e onde está o HEAD?
+
+Resposta:
+
+b) Desenhe o histórico com texto (por exemplo, A <- B...).
+
+Resposta:
+
+c) Um git merge tela feito na main agora seria fast-forward? Por quê?
+
+Resposta:
+
+
+G6.8 — Histórico em desenho e limpeza
+
+Veja o histórico com todas as branches em forma de desenho (git log --oneline --graph --all). Depois, apague a branch despedida (git branch -d despedida).
+
+Apagar a branch apagou o commit Adiciona despedida? Como você confere?
+
+Resposta:

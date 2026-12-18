@@ -1,0 +1,34 @@
+G9.1 — O que mudou neste commit?
+
+Use o git log --oneline para pegar o hash do commit Atualiza a segunda mensagem e mostre esse commit com git show hash. Que linhas ele removeu e acrescentou?
+
+Resposta:
+
+
+G9.2 — Arrependimento antes do add
+
+Acrescente ao ola.py uma linha qualquer, como print("ops"), e salve. Depois, descarte a alteração com git restore ola.py.
+
+O que aconteceu com a linha print("ops")? Dá para recuperá-la com o Git?
+
+Resposta:
+
+
+G9.3 — Arrependimento depois do add
+
+Repita a alteração, rode o git add ola.py e, depois, tire o arquivo da staging area com git restore --staged ola.py.
+
+A linha print("ops") continua no arquivo? Em que área ela está agora?
+
+Resposta:
+
+
+G9.4 — Um atalho só seu
+
+Crie um alias (apelido) para o histórico em desenho e use-o:
+git config --global alias.lg "log --oneline --graph --all"
+git lg
+
+O que o git lg mostra? Em que arquivo o Git guardou esse atalho?
+
+Resposta:

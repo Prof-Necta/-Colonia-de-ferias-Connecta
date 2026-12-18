@@ -1,0 +1,5 @@
+A11.3 — Adivinhe o número (agora de verdade)
+
+Qual é a estratégia que acerta em menos tentativas, qualquer que seja o número sorteado? Que algoritmo do Capítulo A9 ela lembra?
+
+Resposta:
