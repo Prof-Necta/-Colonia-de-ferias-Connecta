@@ -16,7 +16,11 @@ print(c)
 a) O que cada um dos três print mostra.
 
 Resposta:
+[1,2,3,4]
+[1,2,3,4]
+[1,2,3,99]
 
 b) Explique com suas palavras: por que a mudou, se o programa só alterou b?
 
 Resposta:
+Porque "b" aponta para "a", sendo a mesma lista. "c" criou uma cópia de "a"

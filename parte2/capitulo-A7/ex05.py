@@ -17,3 +17,15 @@ if total > 15:
 else:
     aviso = "dentro do limite"
 print(total, aviso)
+
+#Versão encurtada:
+def somar(*valores):
+    return sum(valores)
+
+idade = 17
+categoria = "adulto" if idade >= 18 else "jovem"
+print(categoria)
+
+total = somar(4.5, 7, 6.25)
+aviso = "acima do limite" if total > 15 else "dentro do limite"
+print(total, aviso)

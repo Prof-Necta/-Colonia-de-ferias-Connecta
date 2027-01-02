@@ -15,3 +15,11 @@ print(len(a))
 Escreva a saída de cada linha. Por que a última mostra 4, se o programa fez a.add(3)?
 
 Resposta:
+[1, 2, 3, 4, 5]
+[3, 4]
+[1, 2]
+[5]
+3
+4
+
+A última linha mostra 4 pois um conjunto não permite elementos duplicados.

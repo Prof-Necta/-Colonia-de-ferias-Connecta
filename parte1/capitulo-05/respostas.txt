@@ -18,14 +18,25 @@ print("Contador:", contador)
 a) Escreva a saída completa.
 
 Resposta:
+Volta 0
+Volta 1
+Volta 2
+
+Total: 10
+(O print não está identado no for, então exibe a soma dos números de 1 a 4, omitindo os números 1, 3 e 6)
+
+Contador: Contador: -2
+(O print também não está identado. Então ele só exibirá o final do contador, omitindo o 7, 3 e 1 da contagem)
+
 
 b) Quantas vezes o while repetiu? Faça o teste de mesa da variável contador.
 
 Resposta:
-
+Se repetiu 4 vezes
 
 5.6 — O laço que não para
 
 Por que o laço do ex06.py não para? O que precisa mudar dentro dele?
 
 Resposta:
+Porque faltava algo que alterasse o valor da variável e tornasse o while False ou ter um "break" para finalizar o while.(Mas não faria sentido o Break rs)

@@ -5,3 +5,14 @@
 sala = [[0, 1, 1, 0, 0], [1, 1, 1, 1, 0], [0, 0, 1, 0, 0]]
 
 # Escreva sua solução abaixo:
+mapeamento = {0: "L", 1: "X"}
+poltronas_livres = 0
+
+for fileira in sala:
+    for poltrona in fileira:
+        print(mapeamento[poltrona], end=" ")
+        if poltrona == 0:
+            poltronas_livres += 1
+    print()
+
+print(f"Total de poltronas livres: {poltronas_livres}")

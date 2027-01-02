@@ -8,3 +8,9 @@ livros = [
 ]
 
 # Escreva sua solução abaixo:
+for i, livro in enumerate(livros, start=1):
+    situacao = "Lido" if livro["lido"] else "Não lido"
+    print(f"{i}. {livro['titulo']} - {situacao}")
+
+lidos = sum(1 for livro in livros if livro["lido"])
+print(f"Total de livros lidos: {lidos}")

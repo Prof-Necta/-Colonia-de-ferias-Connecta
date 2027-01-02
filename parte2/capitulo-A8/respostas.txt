@@ -14,14 +14,18 @@ print(misterio(1001))
 a) Escreva a saída.
 
 Resposta:
+7
+14
+2
 
 b) Explique em uma frase o que a função misterio calcula.
 
 Resposta:
-
+Ele calcula a soma dos algarismos de cada número
 
 A8.5 — Fibonacci, rápido e devagar
 
 Por que a função é chamada tantas vezes? O que isso diz sobre usar recursão para o Fibonacci?
 
 Resposta:
+Pois a cada passo ele calula novamente todos os passos anteriores, o que cresce de forma bem grande.

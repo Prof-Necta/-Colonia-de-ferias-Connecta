@@ -3,5 +3,6 @@
 
 def area_retangulo(largura, altura):
     return largura * altura
-
-print(area_retangulo(4))
+largura = int(input("Digite a largura do retângulo: "))
+altura = int(input("Digite a altura do retângulo: "))
+print(area_retangulo(largura, altura))

@@ -3,5 +3,7 @@
 # Rode, leia a mensagem de erro e corrija os dois problemas.
 
 idade = 20
-if idade >= 18
-print("Pode tirar a carteira de motorista.")
+if idade >= 18:
+    print("Pode tirar a carteira de motorista.")
+else:
+    print("Não pode tirar a carteira de motorista.")

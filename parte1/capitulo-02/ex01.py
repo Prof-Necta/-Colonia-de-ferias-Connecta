@@ -3,3 +3,5 @@
 # Use os seus dados.
 
 # Escreva sua solução abaixo:
+
+print("Meu nome é Diego de Oliveira Francisco" "\n" "Moro em Santa Bárbara, Minas Gerais" "\n" "Estou fazendo o curso do programa Conecta Santa Bárbara")

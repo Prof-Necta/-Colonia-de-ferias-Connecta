@@ -4,3 +4,12 @@
 # Depois, a primeira pessoa da lista chega: tire-a da lista com pop(0) e mostre quem chegou e quem ainda falta chegar.
 
 # Escreva sua solução abaixo:
+convidados = ["Ana", "Bruno", "Carla", "Davi"]
+
+nao_vai = input("Quem não vai mais à festa? ")
+if nao_vai in convidados:
+    convidados.remove(nao_vai)
+
+chegou = convidados.pop(0)
+print(f"{chegou} chegou!")
+print(f"ainda faltam {len(convidados)} convidados.")

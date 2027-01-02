@@ -13,14 +13,19 @@ print(cores)
 a) Escreva a saída completa.
 
 Resposta:
+azul
+roxo
+laranja, verde
+4
+[azul, laranja, amarelo, roxo]
 
 b) O que aconteceria se o programa tivesse a linha print(cores[4])? Por quê?
 
 Resposta:
-
+Daria erro pois ultrapassaria o índice que vai até 3.
 
 6.10 — Dias da semana
 
 Por que uma tupla, e não uma lista, combina com os dias da semana? O que acontece se o programa tentar fazer dias[0] = "feriado"?
 
-Resposta:
+Resposta: Pois a tupla é uma espécie de lista que não se altera em relação ao número do índice, tendo um índice fixo.

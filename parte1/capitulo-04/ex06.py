@@ -6,3 +6,14 @@
 # 30 ou mais: obesidade
 
 # Escreva sua solução abaixo:
+peso = float(input("Digite o seu peso em kg: "))
+altura = float(input("Digite a sua altura em metros: "))
+imc = peso / (altura * altura)
+if imc < 18.5:
+    print(f"Seu IMC é {imc:.2f}. Classificação: abaixo do peso.")
+elif imc < 25:
+    print(f"Seu IMC é {imc:.2f}. Classificação: peso normal.")
+elif imc < 30:
+    print(f"Seu IMC é {imc:.2f}. Classificação: sobrepeso.")
+else:
+    print(f"Seu IMC é {imc:.2f}. Classificação: obesidade.")

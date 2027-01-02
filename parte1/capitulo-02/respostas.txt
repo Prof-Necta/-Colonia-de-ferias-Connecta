@@ -13,28 +13,35 @@ print("Fim")
 a) Escreva, linha por linha, tudo o que aparece no terminal.
 
 Resposta:
+Seu nome: Carla
+nome
+Carla
+Olá, Carla !
+Tudo pronto para as férias
 
 b) Por que a segunda e a terceira linhas do programa mostram coisas diferentes?
 
 Resposta:
+Porque na segunda linha o programador colocou entre aspas a variável, definindo "nome" como texto.
+Na tereceira linha o python puxou o valor da variável nome que foi definida no input inicial.
 
 
 2.4 — Três erros, um de cada vez
 
 Para cada erro do ex04.py: em que linha estava, qual foi a mensagem (a última linha do erro) e o que você corrigiu.
 
-Resposta:
-Erro 1:
-Linha:
-Mensagem:
-Correção:
+Resposta: 
+Erro 1: Faltavam as aspas fechando o texto do print.
+Linha: 4
+Mensagem: SyntaxError: unterminated string literal (detected at line 4)
+Correção: print("Bem-vindo à colônia de férias!")
 
-Erro 2:
-Linha:
-Mensagem:
-Correção:
+Erro 2: O input estava com "I" maiúsculo, não sendo reconhecido
+Linha:5
+Mensagem: NameError: name 'Input' is not defined. Did you mean: 'input'?
+Correção: nome = input("Qual é o seu nome? ")
 
-Erro 3:
-Linha:
-Mensagem:
-Correção:
+Erro 3: O parênteses do print não foi fechado.
+Linha:6
+Mensagem: SyntaxError: '(' was never closed
+Correção: print("Até logo,", nome)

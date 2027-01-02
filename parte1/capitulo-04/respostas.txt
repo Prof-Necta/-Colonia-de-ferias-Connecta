@@ -18,7 +18,12 @@ print("Fim da previsão.")
 a) Tudo o que o programa mostra, linha por linha.
 
 Resposta:
+Dia de praia!
+Beba bastante água.
+Fim da previsão.
 
 b) O que aparece se temperatura = 18 e chovendo = True?
 
 Resposta:
+Leve um casaco.
+Fim da previsão.

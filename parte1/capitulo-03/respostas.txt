@@ -12,22 +12,22 @@ print(type("False"))
 Escreva a saída de cada linha. Qual delas surpreendeu você? Por quê?
 
 Resposta:
-1.
-2.
-3.
-4.
-5.
-6.
+1. int
+2. float
+3. str
+4. bool
+5. float
+6. str
 Qual surpreendeu e por quê:
-
+print(type(10 / 2)), eu achei que fosse int. Mas minha esposa me disse que toda divisão gera resposta em decimais.
 
 3.6 — Texto não soma com número
 
 Para cada programa (ex06a.py e ex06b.py): qual é o tipo do erro, o que ele quer dizer e como você corrigiu.
 
 Resposta:
-ex06a.py:
-ex06b.py:
+ex06a.py: TypeError: can only concatenate str (not "int") to str
+ex06b.py: ValueError: invalid literal for int() with base 10: '3.5'
 
 
 3.10 — Verdadeiro ou falso?
@@ -46,12 +46,14 @@ print(10 // 3 == 10 / 3)
 Escreva True ou False para cada linha. Escolha duas e explique o porquê.
 
 Resposta:
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
+1. True
+2. True
+3. False
+4. False
+5. True
+6. True
+7. False
+8. False
 Explicação de duas:
+print("10" == 10) é falso pois "10" é uma string e o 10 é um número inteiro.
+print(2 + 3 * 4 > 13) primeiro se faz a multiplicação, depois a soma e por ultimo a comparação.

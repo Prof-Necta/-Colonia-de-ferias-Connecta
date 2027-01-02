@@ -16,20 +16,25 @@ print(calcular_soma(10, 5) * 2)
 
 a) Escreva a saída completa.
 
-Resposta:
+Resposta: 
+x = None
+y = 5
+30
 
 b) Por que x e y ficaram diferentes?
 
 Resposta:
-
+Pois a função mostrar_soma não salva o valor da soma como variavel, com o return
 
 7.4 — Antes da hora e sem argumento
 
 Para cada programa (ex04a.py e ex04b.py): qual é o erro e por que ele acontece?
 
 Resposta:
-ex04a.py:
-ex04b.py:
+ex04a.py: NameError: name 'triplo' is not defined
+Acontece porque a variável triplo só é definida depois do print, ela tinha que ser definida antes.
+ex04b.py: TypeError: area_retangulo() missing 1 required positional argument: 'altura'
+Acontece pois a variável altura não recebeu um valor de input para fazer o cálculo da área.
 
 
 7.11 — O que fica dentro da função
@@ -49,11 +54,15 @@ print(salario)
 a) Escreva a saída.
 
 Resposta:
+1650
+2000
 
 b) Por que o salario do programa principal não mudou, se a função faz salario = salario + bonus?
 
 Resposta:
+Por que o salario = salario + bonus altera apenas o parametro local, não a variavel salario.
 
 c) O que acontece se o programa tiver um print(bonus) na última linha?
 
 Resposta:
+Vai ocorrer um erro, pois o bonus não é uma variável definida fora da função.

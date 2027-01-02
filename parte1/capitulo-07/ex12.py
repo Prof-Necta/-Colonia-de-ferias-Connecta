@@ -24,3 +24,15 @@ if nota >= 7:
     print("Situação: aprovado(a)")
 else:
     print("Situação: em recuperação")
+
+# Solução abaixo:
+def mostrar_situacao(nome, nota):
+    print("Aluno(a):", nome, "| Nota:", nota)
+    if nota >= 7:
+        print("Situação: aprovado(a)")
+    else:
+        print("Situação: em recuperação")
+lista_alunos = [("Ana", 8), ("Bruno", 5.5), ("Carla", 7)]
+for aluno in lista_alunos:
+    mostrar_situacao(aluno[0], aluno[1])
+print("Fim do programa")

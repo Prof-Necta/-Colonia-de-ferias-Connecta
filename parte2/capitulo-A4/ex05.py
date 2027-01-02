@@ -6,3 +6,13 @@ produtos = ["arroz", "feijão", "café"]
 precos = [25.0, 9.0, 18.0]
 
 # Escreva sua solução abaixo:
+
+tabela_precos = dict(zip(produtos, precos))
+print("Tabela de preços antes do reajuste:")
+for produto, preco in tabela_precos.items():
+    print(f"{produto}: R$ {preco:.2f}")
+
+tabela_precos.update({"café": 21.5, "açúcar": 5.0})
+print("\nTabela de preços após o reajuste:")
+for produto, preco in tabela_precos.items():
+    print(f"{produto}: R$ {preco:.2f}")

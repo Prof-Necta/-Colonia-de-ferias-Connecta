@@ -8,3 +8,10 @@
 fila = ["Ana", "Bruno", "Carla"]
 
 # Escreva sua solução abaixo:
+fila.insert(0, "Dona Neide")  # Atendimento prioritário
+print(f"Fila atualizada: {fila}")
+fila.extend(["Davi", "Elis"])
+print(f"Fila atualizada: {fila}")
+fila.pop(0)  # Atende a primeira pessoa
+print(f"Fila atualizada: {fila}")
+print(f"Pessoas ainda esperando: {len(fila)}")

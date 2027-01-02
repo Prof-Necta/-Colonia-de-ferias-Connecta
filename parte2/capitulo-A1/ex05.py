@@ -4,3 +4,9 @@
 # Tire os espaços e o traço, confira o tamanho com len() e use isdigit(). Para montar o formato, use fatiamento.
 
 # Escreva sua solução abaixo:
+print("Digite um CEP:")
+cep = input().replace(" ", "").replace("-", "")
+if len(cep) == 8 and cep.isdigit():
+    print(f"CEP válido: {cep[:5]}-{cep[5:]}")
+else:
+    print("CEP inválido.")

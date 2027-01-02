@@ -3,3 +3,27 @@ A11.3 — Adivinhe o número (agora de verdade)
 Qual é a estratégia que acerta em menos tentativas, qualquer que seja o número sorteado? Que algoritmo do Capítulo A9 ela lembra?
 
 Resposta:
+A busca binária. Pois ela vai reduzindo a lista de busca pela metade a cada tentativa.
+
+import random
+
+def busca_binaria(lista, alvo):
+    comparacoes = 0
+    esquerda, direita = 0, len(lista) - 1
+    while esquerda <= direita:
+        comparacoes += 1
+        meio = (esquerda + direita) // 2
+        if lista[meio] == alvo:
+            return (meio, comparacoes)
+        elif lista[meio] < alvo:
+            esquerda = meio + 1
+        else:
+            direita = meio - 1
+    return (-1, comparacoes)
+
+num_secreto = random.randint(1, 100)
+numeros = list(range(1, 101))  # Lista de 1 a 100
+
+posicao, tentativas = busca_binaria(numeros, num_secreto)
+print(f"Número secreto: {num_secreto}")
+print(f"A busca binária acertou em {tentativas} tentativas (índice {posicao}).")

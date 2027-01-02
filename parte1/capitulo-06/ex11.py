@@ -5,3 +5,10 @@
 aluno = {"nome": "Lara", "idade": 15, "curso": "Python"}
 
 # Escreva sua solução abaixo:
+print(f"Nome: {aluno['nome']}")
+aluno['idade'] = 1 + aluno['idade']
+cidade = input("Digite a cidade: ")
+aluno['cidade'] = cidade
+print("Ficha completa:")
+for chave, valor in aluno.items():
+    print(f"{chave.capitalize()}: {valor}")

@@ -6,3 +6,12 @@
 # Bateria carregada! se for 80 ou mais.
 
 # Escreva sua solução abaixo:
+bateria = int(input("Digite o nível da bateria (0 a 100): "))
+if bateria < 0 or bateria > 100:
+    print("Valor inválido.")
+elif bateria <= 20:
+    print("Bateria fraca: conecte o carregador.")
+elif bateria <= 79:
+    print("Bateria ok.")
+else:
+    print("Bateria carregada!")

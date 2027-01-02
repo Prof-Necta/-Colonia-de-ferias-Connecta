@@ -5,3 +5,24 @@
 objetos = ["mochila", "boné", "garrafa", "casaco", "boné"]
 
 # Escreva sua solução abaixo:
+def buscar(lista, alvo):
+    for i in range(len(lista)):
+        if lista[i] == alvo:
+            return i
+    return -1
+
+def buscar_todos(lista, alvo):
+    posicoes = []
+    for i in range(len(lista)):
+        if lista[i] == alvo:
+            posicoes.append(i)
+    return posicoes
+
+# Testando a função buscar
+nome_objeto = input("Digite o nome do objeto que deseja buscar: ")
+posicao = buscar(objetos, nome_objeto)
+print(f"O objeto '{nome_objeto}' está na posição {posicao}.")
+
+# Testando a função buscar_todos
+posicoes = buscar_todos(objetos, nome_objeto)
+print(f"O objeto '{nome_objeto}' está nas posições: {posicoes}")

@@ -17,7 +17,12 @@ for numero, nome in pares:
 a) Escreva a saída completa.
 
 Resposta:
+25 / 12
+3 2 1
+um 10
+dois 20
 
 b) O que aconteceria com a linha dia, mes = data? Por quê?
 
 Resposta:
+Ocorreria um erro porque o valor "ano" ficaria se uma variável adequada. É um erro de "desempacotamento"

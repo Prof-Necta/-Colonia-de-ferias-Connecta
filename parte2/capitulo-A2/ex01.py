@@ -5,3 +5,7 @@
 notas = [7.5, 9.0, 6.0, 8.5, 10.0]
 
 # Escreva sua solução abaixo:
+print("Notas em ordem decrescente:", sorted(notas, reverse=True))
+print("Maior nota:", max(notas))
+print("Menor nota:", min(notas))
+print("Lista original:", notas)
